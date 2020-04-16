@@ -1,8 +1,8 @@
-Ceci est une explication des modèles de page du thème Atlas.
+Ceci est une explication des **modèles de page** du thème Atlas.
 
 ## Le principe des pages 
 
-Les pages sont de simples fichiers de texte. Pour obtenir certains éléments de mise en page comme des titres, des listes à puce, des images, des liens, on utilise le langage Markdown. Voici une page avec [plus d'infos sur la syntaxe Markdown](https://cours-web.ch/divers/markdown/). 
+Les pages sont de simples fichiers de texte. Pour obtenir certains éléments de mise en page comme des titres, des listes à puce, des images, des liens, on utilise le langage Markdown. Voici [plus d'infos sur la syntaxe Markdown](https://cours-web.ch/divers/markdown/). 
 
 Le nom des fichiers devra se terminer par `.md` (md signifie "Markdown").
 
@@ -10,7 +10,7 @@ Le nom des fichiers devra se terminer par `.md` (md signifie "Markdown").
 
 Vous pouvez mettre les pages dans des dossiers, ou les laisser au premier niveau. Choisissez ce qui est le mieux pour votre organisation, cela n'a pas d'influence sur le fonctionnement du site.
 
-### Le bloc de code Front-Matter
+## Le bloc de métadonnées
 
 Vous pouvez définir un en-tête contenant des métadonnées. Il s'agit d'un bloc délimité par des doubles tirets: "--". Exemple:
 
