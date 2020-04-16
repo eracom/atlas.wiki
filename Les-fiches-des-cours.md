@@ -10,7 +10,7 @@ Vous pouvez mettre les cours dans des dossiers, ou les laisser au premier niveau
 
 Vous pouvez également les ranger dans plusieurs dossiers pour différencier des types de cours (par exemple: EP, AP, cours de théorie, de pratique...) en fonction de la structure de votre programme. Ces dossiers servent à votre confort mais n'affectent pas la logique du site. Pour différencier, utiliser les métadonnées (voir ci-dessous).
 
-## Le bloc de code Front-Matter
+## Le bloc de métadonnées
 
 Vous pouvez définir un en-tête contenant des métadonnées. Il s'agit d'un bloc délimité par des doubles tirets: "--". Un exemple:
 
