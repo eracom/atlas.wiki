@@ -35,10 +35,14 @@ profs:
 ---
 ```
 
+### Les indispensables
+
 Cet exemple contient un grand nombre de métadonnées, elles ne sont pas toutes obligatoires. Les seules qui sont nécessaires pour le bon fonctionnement sont:
 
 - `title`: Indique le titre à afficher (si non rempli, utilise la première balise H1 du contenu).
 - `layout`: Spécifie le modèle de page à utiliser. Il est important d'indiquer: `cours`.
+
+### Autres métadonnées
 
 Les autres données sont facultatives. Leur utilité:
 
