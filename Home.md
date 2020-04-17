@@ -19,6 +19,6 @@ Un exemple de plan de formation utilisant Atlas:
 
 ## FAQ
 
-### Qu'est-ce que *Jekyll*?
+### Qu'est-ce que Jekyll?
 
-*Jekyll* est un "générateur de sites statique": un outil pour créer des sites à partir de simples fichiers texte. Le contenu peut être formaté en *Markdown*. Les modèles de page sont codés en syntaxe *Liquid* (an open-source template language created by Shopify).
+**Jekyll** est un "générateur de sites statique": un outil pour créer des sites à partir de simples fichiers texte. Le contenu peut être formaté en **Markdown**. Les modèles de page sont codés en syntaxe **[Liquid](https://shopify.github.io/liquid/)** (langage de templating open-source créé par Shopify).
