@@ -11,6 +11,10 @@ Atlas est un outil pour gérer des plans de formation. Le principe:
 2. [Les modèles de page](https://github.com/eracom/atlas/wiki/Les-mod%C3%A8les-de-page) (pour produire des vues d'ensemble)
 3. [La navigation](https://github.com/eracom/atlas/wiki/La-navigation)
 
+## Une vidéo explicative
+
+https://www.youtube.com/watch?v=5RT4l1X9xG4
+
 ## Voir un exemple:
 
 Un exemple de plan de formation utilisant Atlas:
