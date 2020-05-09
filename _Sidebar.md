@@ -3,4 +3,5 @@
 - [Les fiches des cours](Les-fiches-des-cours)
 - [Les modèles de page](Les-modèles-de-page)
   - [Modèle de page : liste](Modèle-de-page-%3A-liste)
+  - [Modèle de page : cursus](Modèle-de-page-%3A-cursus)
 - [Liste des acronymes](Liste-des-acronymes)
