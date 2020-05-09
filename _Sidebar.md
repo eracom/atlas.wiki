@@ -2,4 +2,5 @@
 - [La navigation](La-navigation)
 - [Les fiches des cours](Les-fiches-des-cours)
 - [Les modèles de page](Les-modèles-de-page)
+  - [Modèle de page : liste](Modèle-de-page-:-liste)
 - [Liste des acronymes](Liste-des-acronymes)
