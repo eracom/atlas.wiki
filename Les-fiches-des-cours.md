@@ -1,3 +1,5 @@
+# Les fiches des cours
+
 Les cours sont de simples fichiers de texte. Le nom des fichiers devra se terminer par `.md` (md signifie "Markdown").
 
 ## Formatage du contenu
