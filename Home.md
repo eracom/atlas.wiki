@@ -1,9 +1,9 @@
-Cette documentation explique comment utiliser le thème Atlas.
+Cette documentation explique comment utiliser le système Atlas, un outil pour gérer des plans de formation. 
 
-Atlas est un outil pour gérer des plans de formation. Le principe:
+Le principe:
 
-- Chaque cours est décrit dans un fichier texte.
-- Le système permet de générer des vues d'ensemble du programme de formation.
+- **Chaque cours** est décrit dans un fichier texte.
+- Le système permet de générer **des vues d'ensemble** du programme de formation.
 
 ## Informations pour l'utilisation
 
