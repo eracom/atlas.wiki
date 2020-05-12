@@ -1,4 +1,4 @@
-- [Accueil](Home.md)
+- [Accueil](Home)
 - [La navigation](La-navigation)
 - [Les fiches des cours](Les-fiches-des-cours)
 - [Les modèles de page](Les-modèles-de-page)
