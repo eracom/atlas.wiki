@@ -54,3 +54,8 @@ Les autres données sont facultatives. Leur utilité:
 - `cursus`: indique à quel semestre du cursus le cours aura lieu. Dans cet exemple on a deux voies (Dual, Plein-temps) qui auront ce cours à des semestres différents.
 - `competences`: permet de se référer à une liste de compétences opérationnelles propres à la formation.
 - `profs`: permet d'indiquer les noms d'enseignant·es pouvant donner ce cours.
+
+Il existe aussi des métadonnées "standard" de Jekyll (voir [documentation Jekyll](https://jekyllrb.com/docs/front-matter/)):
+
+- `permalink`: permet d'indiquer une URL différente de celle générée automatiquement à partir du nom de fichier.
+- `published`: en mettant "false", la page ne sera pas publiée sur le site.
