@@ -10,7 +10,7 @@ semestres: S1,S2,S3,S4,S5,S6
 ---
 ```
 
-Dans cet exemple, on définit deux éléments.
+Dans cet exemple, on définit trois éléments.
 
 - ``layout``: spécifie que le modèle "cursus" sera utilisé pour afficher la page.
 - ``formation``: cette variable est optionnelle. Permet d'afficher le cursus d'une certaine formation. Si cette variable n'est pas définie, tous les cours sont affichés.
