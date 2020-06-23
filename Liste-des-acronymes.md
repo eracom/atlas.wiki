@@ -15,13 +15,12 @@ code: EPLOIN
 ---
 ```
 
-Si on veut que les fiches de cours affichent l'énoncé complet, on peut créer une liste des acronymes. Il faut pour cela créer une page avec le titre "Acronymes".
+Si on veut que les fiches de cours affichent l'énoncé complet, on peut créer une **liste des acronymes**. Il faut pour cela créer une page avec le titre "Acronymes".
 
 Voici un exemple de contenu pour cette page:
 
 ```
 ---
-layout: default
 title: Acronymes
 acronymes:
   EPANTE: Anglais technique
@@ -29,7 +28,7 @@ acronymes:
   EPAUCO: Audiovisuel concept
 ---
 
-Ce document contient les **acronymes** des cours Interactive Media Designer.
+Ce document contient les acronymes des cours.
 ```
 
 La liste peut être aussi longue que souhaitée.
@@ -40,4 +39,4 @@ Voici une fiche de cours qui utilise cette méthode:
 
 ![Affichage des acronymes](images/affichage-acronyme.png)
 
-Au lieu de montrer seulement l'acronyme saisi dans la fiche, cette vue montre le terme entier (entre parenthèses).
+Au lieu de montrer seulement l'acronyme "EPLOIN" saisi dans la fiche, la fiche montre le terme entier (Logiciels & Informatique).
