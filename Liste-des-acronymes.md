@@ -33,3 +33,11 @@ Ce document contient les **acronymes** des cours Interactive Media Designer.
 ```
 
 La liste peut être aussi longue que souhaitée.
+
+## Le résultat
+
+Voici une fiche de cours qui utilise cette méthode:
+
+![Affichage des acronymes](images/affichage-acronyme.png)
+
+Au lieu de montrer seulement l'acronyme saisi dans la fiche, cette vue montre le terme entier (entre parenthèses).

@@ -7,9 +7,10 @@ Le principe:
 
 ## Informations pour l'utilisation
 
-1. [Les fiches des cours](https://github.com/eracom/atlas/wiki/Les-fiches-des-cours)
-2. [Les modèles de page](https://github.com/eracom/atlas/wiki/Les-mod%C3%A8les-de-page) (pour produire des vues d'ensemble)
-3. [La navigation](https://github.com/eracom/atlas/wiki/La-navigation)
+1. [Démarrer](D%C3%A9marrer) : les réflexions à mener pour organiser vos fichiers.
+2. [Les fiches des cours](Les-fiches-des-cours)
+3. [Les modèles de page](https://github.com/eracom/atlas/wiki/Les-mod%C3%A8les-de-page) (pour produire des vues d'ensemble)
+4. [La navigation](https://github.com/eracom/atlas/wiki/La-navigation)
 
 ## Une vidéo explicative
 
