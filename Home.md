@@ -1,5 +1,7 @@
 Cette documentation explique comment utiliser le système Atlas, un outil pour gérer des plans de formation. 
 
+![Exemple de plan de formation](images/plan-formation-imd-exemple.jpg)
+
 Le principe:
 
 - **Chaque cours** est décrit dans un fichier texte.
