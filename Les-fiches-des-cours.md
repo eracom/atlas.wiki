@@ -48,10 +48,11 @@ Cet exemple contient un grand nombre de métadonnées, elles ne sont pas toutes 
 
 Les autres données sont facultatives. Leur utilité:
 
-- `type`: permet de classer les cours, et de les afficher par listes.
+- `type`: permet de classer les cours, et de les afficher par listes (voir: [Modèle de page-liste](Modèle-de-page-%3A-liste)).
 - `code`: permet d'indiquer un acronyme, une abréviation.
 - `periodes`: nombre de périodes semestrielles. Certains modèles de page les additionneront pour indiquer le total de périodes du semestre.
-- `cursus`: indique à quel semestre du cursus le cours aura lieu. Dans cet exemple on a deux voies (Dual, Plein-temps) qui auront ce cours à des semestres différents.
+- `cursus`: indique à quel moment du cursus le cours aura lieu. Dans cet exemple on a deux voies (Dual, Plein-temps) qui auront ce cours à des semestres différents. Les unités peuvent être indiquées librement en semestres (S1,S2...), semaines, jours (Lundi, Mardi...). Elles devront correspondre aux unités qui figurent dans [la page Cursus](Modèle-de-page-%3A-cursus).
+- `timeunit`: permet de définir un terme autre que "Semestre" (p.ex. Jour, Semaine, Année).
 - `competences`: permet de se référer à une liste de compétences opérationnelles propres à la formation.
 - `profs`: permet d'indiquer les noms d'enseignant·es pouvant donner ce cours.
 

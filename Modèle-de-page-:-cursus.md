@@ -1,4 +1,6 @@
-Le modèle de page **cursus** produit une vue globale du cursus.
+Le modèle de page **cursus** produit une vue globale du cursus:
+
+![](images/plan-formation-couleurs.png)
 
 Voici ce que vous mettrez dans l'en-tête:
 
@@ -14,4 +16,14 @@ Dans cet exemple, on définit trois éléments.
 
 - ``layout``: spécifie que le modèle "cursus" sera utilisé pour afficher la page.
 - ``formation``: cette variable est optionnelle. Permet d'afficher le cursus d'une certaine formation. Si cette variable n'est pas définie, tous les cours sont affichés.
-- ``semestres``: indique les semestres à afficher.
+- ``semestres``: indique les semestres à afficher. Il peut aussi s'agir de semaines, jours...
+
+Voici un exemple de cursus qui n'a pas de semestres, et utilise un affichage de la semaine: 
+
+![](images/exemple-cursus-jours.png)
+
+Pour obtenir cet affichage, on utilise ce code:
+
+```
+semestres: Lundi,Mardi,Mercredi,Jeudi,Vendredi
+```
