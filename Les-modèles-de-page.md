@@ -12,11 +12,13 @@ Vous pouvez mettre les pages dans des dossiers, ou les laisser au premier niveau
 
 ## Le bloc de métadonnées
 
-Vous pouvez définir un en-tête contenant des métadonnées. Il s'agit d'un bloc délimité par des doubles tirets: "--". Exemple:
+Vous pouvez définir un en-tête contenant des métadonnées. Il s'agit d'un bloc délimité par des doubles tirets: "--". 
+
+Exemple:
 
 ```
 ---
-layout: cours-liste
+layout: liste
 type: AP
 ---
 ```
@@ -31,7 +33,4 @@ Dans cet exemple, on définit deux éléments.
 - **cours** : produit la vue d'une fiche de cours. 
 - **liste** : produit une liste de tous les cours. peuvent être "filtrés" par type.
 - **cursus** : produit une vue du cursus par semestre, pour un certain type d'élèves (p.ex. Dual, Plein-temps, FPC).
-
-## Liens et ressources
-
-- La documentation officielle de Jekyll: https://jekyllrb.com/
+- 

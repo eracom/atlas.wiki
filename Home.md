@@ -1,6 +1,6 @@
-Cette documentation explique comment utiliser le système Atlas, un outil pour gérer des plans de formation. 
+Cette documentation explique comment utiliser le système Atlas, un outil pour gérer des **plans de formation**. 
 
-Le principe:
+## Le principe:
 
 **Chaque cours** est décrit dans un fichier texte.
 
@@ -32,4 +32,4 @@ Un exemple de plan de formation utilisant Atlas:
 
 ### Qu'est-ce que Jekyll?
 
-**Jekyll** est un "générateur de sites statique": un outil pour créer des sites à partir de simples fichiers texte. Le contenu peut être formaté en **[Markdown](https://cours-web.ch/divers/markdown/)**. Les modèles de page sont codés en syntaxe **[Liquid](https://shopify.github.io/liquid/)** (langage de templating open-source créé par Shopify).
+**Jekyll** est un "générateur de sites statique": un outil pour créer des sites à partir de simples fichiers texte. Le contenu peut être formaté en **[Markdown](https://cours-web.ch/divers/markdown/)**. Les modèles de page sont codés en syntaxe **[Liquid](https://shopify.github.io/liquid/)** (langage de templating open-source créé par Shopify). La documentation officielle de Jekyll: [La documentation officielle de Jekyll: https://jekyllrb.com/](https://jekyllrb.com/)
