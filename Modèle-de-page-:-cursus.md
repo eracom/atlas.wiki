@@ -7,7 +7,7 @@ Voici ce que vous mettrez dans l'en-tête:
 ```
 ---
 layout: cursus
-formation: FPC
+cursus: FPC
 semestres: S1,S2,S3,S4,S5,S6
 ---
 ```
@@ -15,7 +15,7 @@ semestres: S1,S2,S3,S4,S5,S6
 Dans cet exemple, on définit trois éléments.
 
 - ``layout``: spécifie que le modèle "cursus" sera utilisé pour afficher la page.
-- ``formation``: cette variable est optionnelle. Permet d'afficher le cursus d'une certaine formation. Si cette variable n'est pas définie, tous les cours sont affichés.
+- ``cursus``: cette variable est optionnelle. Permet d'afficher un cursus particulier (Duals, Plein-temps, FPC...). Si cette variable n'est pas définie, tous les cours sont affichés.
 - ``semestres``: indique les semestres à afficher. Il peut aussi s'agir de semaines, jours...
 
 Voici un exemple de cursus qui n'a pas de semestres, et utilise un affichage de la semaine: 
