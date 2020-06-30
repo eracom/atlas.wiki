@@ -27,3 +27,7 @@ Pour obtenir cet affichage, on utilise ce code:
 ```
 semestres: Lundi,Mardi,Mercredi,Jeudi,Vendredi
 ```
+
+## Autres paramètres:
+
+* ``ordre``: le contenu de ce paramètre peut être: `title` (le réglage par défaut), `path` (par nom du fichier, y compris le nom du dossier parent) ou tout autre champ dans les métadonnées des cours: p.ex. `type`, `code`...
