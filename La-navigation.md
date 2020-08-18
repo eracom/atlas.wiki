@@ -3,20 +3,15 @@ La navigation est construite de manière automatique, et va contenir:
 - Toutes les pages utilisant le modèle "liste".
 - Toutes les pages utilisant le modèle "cursus".
 
-Si on veut personnaliser cela, on peut "surcharger" le code utilisé. Il faut créer le fichier suivant et l'inclure dans son site: `_includes/nav.html`
+Si on veut personnaliser cela, on peut définir les pages qui seront dans le menu.
 
-Voici le code que vous pourriez mettre dans votre `nav.html`, pour avoir un menu personnalisé:
+Pour cela il faut modifier le contenu du fichier `_config.yml`. Vous ajoutez un élément "menu" et vous définissez les pages en indiquant leur titre (ce qui se trouve dans le champ "title").
 
-```html
-<ul class="page-nav">
-  <li>
-    <a href="{{ '/about' | relative_url }}" class="btn">À propos</a>
-  </li>
-  <li>
-    <a href="{{ '/cursus-plein-temps' | relative_url }}" class="btn">Cursus Plein-temps</a>
-  </li>
-  <li>
-    <a href="{{ '/contact' | relative_url }}" class="btn">Contact</a>
-  </li>
-</ul>
+Voici un exemple qui produira un menu avec trois pages:
+
+```
+menu:
+  - Cours
+  - Compétences
+  - Processus
 ```
