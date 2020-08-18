@@ -7,3 +7,4 @@
   - [Modèle de page : cursus](Modèle-de-page-%3A-cursus)
 - [Couleurs](Couleurs)
 - [Liste des acronymes](Liste-des-acronymes)
+- [Référentiel de compétences](Référentiel-de-compétences)
