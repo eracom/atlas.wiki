@@ -36,4 +36,4 @@ Un exemple de plan de formation utilisant Atlas:
 
 ### Une modification ne me convient pas, peut-on revenir à une version plus ancienne d'Atlas?
 
-Oui. Dans le fichier `_config.yml`, au lieu de définir remote_theme: `eracom/atlas`, on peut spécifier une branche ou un commit précis. P.ex. remote_theme: eracom/atlas@bf2fdb1.
+Oui. Dans le fichier `_config.yml`, au lieu de définir remote_theme: `eracom/atlas`, on peut spécifier une branche ou un [commit](https://github.com/eracom/atlas/commits/master) précis. P.ex. remote_theme: eracom/atlas@bf2fdb1.
