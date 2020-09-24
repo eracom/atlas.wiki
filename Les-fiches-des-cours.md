@@ -60,3 +60,12 @@ Il existe aussi des métadonnées "standard" de Jekyll (voir [documentation Jeky
 
 - `permalink`: permet d'indiquer une URL différente de celle générée automatiquement à partir du nom de fichier.
 - `published`: en mettant "false", la page ne sera pas publiée sur le site.
+
+### Afficher un cours à plusieurs semestres
+
+Une même fiche de cours doit apparaître à plusieurs semestres, par exemple en S1 et S2? Dans ce cas il faut écrire le champ cursus de cette manière:
+
+```
+  - Dual: S1
+  - Dual: S2
+```
