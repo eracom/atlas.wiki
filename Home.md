@@ -32,7 +32,7 @@ Un exemple de plan de formation utilisant Atlas:
 
 ### Qu'est-ce que Jekyll?
 
-**Jekyll** est un "générateur de sites statique": un outil pour créer des sites à partir de simples fichiers texte. Le contenu peut être formaté en **[Markdown](https://cours-web.ch/divers/markdown/)**. Les modèles de page sont codés en syntaxe **[Liquid](https://shopify.github.io/liquid/)** (langage de *templating* open-source créé par Shopify). La documentation officielle de Jekyll: [https://jekyllrb.com/](https://jekyllrb.com/)
+**Jekyll** est un "générateur de sites statique": un outil pour créer des sites à partir de simples fichiers texte. Le contenu peut être formaté en **[Markdown](https://cours-web.ch/markdown/)**. Les modèles de page sont codés en syntaxe **[Liquid](https://shopify.github.io/liquid/)** (langage de *templating* open-source créé par Shopify). La documentation officielle de Jekyll: [https://jekyllrb.com/](https://jekyllrb.com/)
 
 ### Une modification ne me convient pas, peut-on revenir à une version plus ancienne d'Atlas?
 
