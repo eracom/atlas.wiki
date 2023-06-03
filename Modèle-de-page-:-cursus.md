@@ -31,3 +31,4 @@ semestres: Lundi,Mardi,Mercredi,Jeudi,Vendredi
 ## Autres paramètres:
 
 * ``ordre``: le contenu de ce paramètre peut être: `title` (le réglage par défaut), `path` (par nom du fichier, y compris le nom du dossier parent) ou tout autre champ dans les métadonnées des cours: p.ex. `type`, `code`...
+* Si on utilise ``ordre`` avec un champ personnalisé, comme ``ordre: type``, l'ordre des types sera toujours alphabétique. Par exemple si un cursus utilise: ``type: science``, ``type: langues``, ``type: arts``, alors l'ordre d'affichage sera: arts, langues, science. Si on veut modifier cet ordre, il est possible de numéroter: ``type: 10-science``, ``type: 20-langues``, ``type: 30-arts``, etc. 
