@@ -4,23 +4,24 @@ Il est possible de définir les couleurs de votre plan de formation. Un exemple:
 
 ## La méthode:
 
-- Créer **une page** qui contiendra la liste des couleurs. Vous pouvez la nommer `couleurs.md` pour plus de clarté. 
-- Son bloc de méta-données devra contenir `title: Couleurs`, ainsi qu'une liste de couleurs. Voici un exemple:
+- Créer **un fichier _data/couleurs.yml** qui contiendra la liste des couleurs. 
+- Ce fichier doit contenir la liste de couleurs, selon l'exemple suivant:
 
-```
----
-title: Couleurs
-couleurs:
-  code-DRSOC: LightCyan
-  code-DROCO: LightCyan
-  type-langues: PaleGreen
-  type-sciences: rgb(255,249,184)  
----
+```yml
+# Couleurs du Plan de formation
+# Chaque clé génère une classe CSS : .<clé> { background: <valeur>; }
+# (voir _includes/couleurs.html)
+
+type-langues: PaleGreen
+type-sciences: rgb(255,249,184)
+type-AP: rgb(255 222 188)
+code-DRSOC: LightCyan
+code-DROCO: LightCyan
 ```
 
 ## Explication
 
-Dans ce code, on définit quatre couleurs spécifiques. Selon la manière dont on a organisé son programme de cours, on aura défini des "types" (cours AP, cours EP...) ou attribué des "codes" (DEFMAL, DRSOC...).
+Dans ce code, on définit cinq couleurs spécifiques. Selon la manière dont on a organisé son programme de cours, on aura défini des "types" (cours AP, cours EP...) ou attribué des "codes" (DEFMAL, DRSOC...).
 
 Dans notre exemple, on décide de coloriser en bleu clair (LightCyan) [le cours de *Droit social*](https://raw.githubusercontent.com/eracom/formation-exemple/master/cours/droit-social.md). Ce cours possède un code: DRSOC. Nous utilisons ce code pour lui attribuer une couleur. 
 
